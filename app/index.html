@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Ledger — Black Friday deals, checked by hand</title>
+<meta name="description" content="Black Friday and Cyber Monday deals with sale price, usual price, discount, store link, check time and source for every deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">Black Friday · Cyber Monday · Prices checked 27 Nov 2026</p>
+    <h1>Bargain Ledger</h1>
+    <p class="lede">Real deals, checked one by one. Every card shows the sale price, the usual price, the discount worked out from those two numbers, when the price was checked, and where it was read.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<section class="controls" aria-label="Search and filters">
+  <div class="controls-inner">
+    <label class="search-box">
+      <span>Search deals</span>
+      <input id="search" type="search" placeholder="Try: OLED, AirPods, Dyson, mixer" autocomplete="off">
+    </label>
+    <label>
+      <span>Category</span>
+      <select id="category"></select>
+    </label>
+    <label>
+      <span>Store</span>
+      <select id="store"></select>
+    </label>
+    <label>
+      <span>Discount</span>
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="25">25% or more</option>
+        <option value="40">40% or more</option>
+        <option value="50">50% or more</option>
+      </select>
+    </label>
+    <label>
+      <span>Sort</span>
+      <select id="sort">
+        <option value="score">Best deal score first</option>
+        <option value="percent">Biggest discount %</option>
+        <option value="saving">Biggest dollar saving</option>
+        <option value="price">Lowest price</option>
+      </select>
+    </label>
+  </div>
+  <p class="result-line" id="resultLine" role="status"></p>
+</section>
+
+<main>
+  <section id="compareStrip" class="compare-strip" aria-label="Same product, two stores"></section>
+  <section id="dealGrid" class="deal-grid" aria-label="Deals"></section>
+  <p id="emptyState" class="empty" hidden>No deals match that search. Clear a filter to see the full ledger again.</p>
+
+  <section class="method">
+    <h2>How the deal score works</h2>
+    <p>Score = discount percent, plus 8 points when the cited source calls the price a record or lowest-ever low, plus up to 6 points for a large dollar saving. A card is labelled <strong>Strong deal</strong> at 40% off or more, <strong>Good deal</strong> at 25% or more, and <strong>Routine sale</strong> below that. Where a cut is measured against a high list price, the card says so. Prices move fast on Black Friday weekend: the store link opens the live price, and the check time on each card says when the price here was read.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Bargain Ledger · 26 deals checked 27 November 2026 · Prices in USD · Always confirm the price at the store before buying.</p>
+</footer>
+</body>
+</html>
